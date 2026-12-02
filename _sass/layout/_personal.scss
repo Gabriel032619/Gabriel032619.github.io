@@ -41,6 +41,7 @@ html[data-theme="dark"] {
 }
 
 body {
+  padding-top: 0;
   padding-bottom: 0;
   background: var(--editorial-bg);
   color: var(--editorial-ink);
@@ -79,13 +80,13 @@ a {
 
 .masthead__inner-wrap {
   max-width: 1170px;
-  padding: 2rem 1.5rem 0;
+  padding: 1rem 1.5rem 0;
 }
 
 .site-brand {
   display: flex;
   width: fit-content;
-  margin: 0 auto 1.6rem;
+  margin: 0 auto 1rem;
   flex-direction: column;
   align-items: center;
   color: var(--editorial-ink);
@@ -159,7 +160,7 @@ a {
 .greedy-nav a,
 .greedy-nav #theme-toggle > button {
   margin: 0 0.9rem;
-  padding: 1.15rem 0.35rem 1.05rem;
+  padding: 0.85rem 0.35rem 0.75rem;
   color: var(--editorial-ink);
   font-size: 0.78rem;
   font-weight: 600;
@@ -187,7 +188,7 @@ a {
 /* Shared page frame */
 #main {
   max-width: 1170px;
-  margin-top: 2.8rem;
+  margin-top: 1.8rem;
   padding-right: 1.5rem;
   padding-left: 1.5rem;
 }
@@ -635,11 +636,11 @@ a {
 
 @media screen and (max-width: 650px) {
   .masthead__inner-wrap {
-    padding: 1.45rem 0.9rem 0;
+    padding: 0.75rem 0.9rem 0;
   }
 
   .site-brand {
-    margin-bottom: 1.15rem;
+    margin-bottom: 0.75rem;
   }
 
   .site-brand__name {
@@ -649,13 +650,13 @@ a {
   .greedy-nav a,
   .greedy-nav #theme-toggle > button {
     margin: 0 0.45rem;
-    padding: 0.95rem 0.2rem 0.85rem;
+    padding: 0.72rem 0.2rem 0.65rem;
     font-size: 0.69rem;
     letter-spacing: 0.1em;
   }
 
   #main {
-    margin-top: 2rem;
+    margin-top: 1.25rem;
     padding-right: 1rem;
     padding-left: 1rem;
   }

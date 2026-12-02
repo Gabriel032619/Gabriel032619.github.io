@@ -58,13 +58,14 @@ function updateNav() {
   // Keep counter updated
   $btn.attr("count", breaks.length);
 
-  // update masthead height and the body/sidebar top padding
+  // Reserve masthead space only when the masthead is fixed.
   var mastheadHeight = $('.masthead').height();
-  $('body').css('padding-top', mastheadHeight + 'px');
+  var mastheadIsFixed = $('.masthead').css('position') === 'fixed';
+  $('body').css('padding-top', mastheadIsFixed ? mastheadHeight + 'px' : '0');
   if ($(".author__urls-wrapper button").is(":visible")) {
     $(".sidebar").css("padding-top", "");
   } else {
-    $(".sidebar").css("padding-top", mastheadHeight + "px");
+    $(".sidebar").css("padding-top", mastheadIsFixed ? mastheadHeight + "px" : "0");
   }
 
 }
