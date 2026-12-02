@@ -11,7 +11,7 @@ redirect_from:
 <div class="editorial-home">
   <div class="editorial-grid">
     <main class="editorial-main" aria-labelledby="selected-work-title">
-      <h2 id="selected-work-title" class="editorial-heading">Selected academic work</h2>
+      <h2 id="selected-work-title" class="editorial-heading">Selected publication</h2>
 
       <div class="editorial-features">
         <article class="editorial-feature">
@@ -26,17 +26,6 @@ redirect_from:
           </div>
         </article>
 
-        <article class="editorial-feature">
-          <a class="editorial-feature__visual" href="/cv/#cv-education">
-            <span class="editorial-feature__code">R01</span>
-            <span>CSPT</span>
-          </a>
-          <div class="editorial-feature__content">
-            <p class="editorial-eyebrow">Research profile</p>
-            <h2><a href="/cv/#cv-education">Cyber Security, Privacy and Trust</a></h2>
-            <p>Postgraduate study at the University of Edinburgh, grounded in a computer science background.</p>
-          </div>
-        </article>
       </div>
     </main>
 
