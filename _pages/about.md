@@ -32,10 +32,6 @@ redirect_from:
       <h3>Research on Facial Emotion Analysis Based on Multi-layer Convolutional Neural Network Method</h3>
       <p class="publication-entry__links"><a href="https://doi.org/10.1109/ICETCI64844.2025.11084056">paper</a></p>
       <p class="publication-entry__authors"><strong>Chenyang Zhao</strong>, Chang Liu</p>
-      <ul>
-        <li>Explores facial emotion analysis using a multi-layer convolutional neural network method.</li>
-        <li>Published in the 2025 IEEE 5th International Conference on Electronic Technology, Communication and Information.</li>
-      </ul>
     </div>
   </article>
 </section>
