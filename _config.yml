@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Chenyang Zhao"
 title_separator          : "-"
 name                     : &name "Chenyang Zhao"
-description              : &description "Academic portfolio of Chenyang Zhao, covering computer science, cyber security, privacy, trust, and facial emotion analysis."
+description              : &description "Academic portfolio of Chenyang Zhao, covering computer science, cyber security, agent deception, LLM alignment and AI Safety"
 url                      : https://gabriel032619.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
