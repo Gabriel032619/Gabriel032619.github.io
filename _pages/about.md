@@ -16,20 +16,26 @@ redirect_from:
       <div class="editorial-features">
         <article class="editorial-feature">
           <a class="editorial-feature__visual" href="https://doi.org/10.1109/ICETCI64844.2025.11084056">
-            <img src="/images/publication-cnn.svg" alt="Editorial cover for the facial emotion analysis publication">
+            <span class="editorial-feature__code">P01</span>
+            <span>IEEE<br>2025</span>
           </a>
-          <p class="editorial-eyebrow">Publication · IEEE ICETCI · 2025</p>
-          <h2><a href="https://doi.org/10.1109/ICETCI64844.2025.11084056">Research on Facial Emotion Analysis Based on Multi-layer Convolutional Neural Network Method</a></h2>
-          <p>Chenyang Zhao and Chang Liu</p>
+          <div class="editorial-feature__content">
+            <p class="editorial-eyebrow">Publication · IEEE ICETCI · 2025</p>
+            <h2><a href="https://doi.org/10.1109/ICETCI64844.2025.11084056">Research on Facial Emotion Analysis Based on Multi-layer Convolutional Neural Network Method</a></h2>
+            <p>Chenyang Zhao and Chang Liu</p>
+          </div>
         </article>
 
         <article class="editorial-feature">
           <a class="editorial-feature__visual" href="/cv/#cv-education">
-            <img src="/images/research-security.svg" alt="Editorial cover representing cyber security, privacy and trust">
+            <span class="editorial-feature__code">R01</span>
+            <span>CSPT</span>
           </a>
-          <p class="editorial-eyebrow">Research profile</p>
-          <h2><a href="/cv/#cv-education">Cyber Security, Privacy and Trust</a></h2>
-          <p>Postgraduate study at the University of Edinburgh, grounded in a computer science background.</p>
+          <div class="editorial-feature__content">
+            <p class="editorial-eyebrow">Research profile</p>
+            <h2><a href="/cv/#cv-education">Cyber Security, Privacy and Trust</a></h2>
+            <p>Postgraduate study at the University of Edinburgh, grounded in a computer science background.</p>
+          </div>
         </article>
       </div>
     </main>

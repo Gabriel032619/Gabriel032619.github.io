@@ -241,14 +241,19 @@ a {
 
 .editorial-features {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.2rem;
+  border-top: 1px solid var(--editorial-line);
 }
 
 .editorial-feature {
+  display: grid;
+  grid-template-columns: 7.5rem minmax(0, 1fr);
+  gap: 1.35rem;
+  align-items: start;
   min-width: 0;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid var(--editorial-line);
 
-  > p:last-child {
+  .editorial-feature__content > p:last-child {
     margin: 0;
     color: var(--editorial-muted);
     font-size: 0.88rem;
@@ -273,23 +278,38 @@ a {
 }
 
 .editorial-feature__visual {
-  display: block;
-  margin-bottom: 1rem;
-  overflow: hidden;
-  background: var(--editorial-surface);
+  display: flex;
+  width: 7.5rem;
+  aspect-ratio: 1;
+  padding: 0.75rem;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 1px solid var(--editorial-line);
+  background: var(--editorial-blue);
+  color: var(--editorial-ink);
   text-decoration: none;
 
-  img {
-    display: block;
-    width: 100%;
-    aspect-ratio: 4 / 5;
-    object-fit: cover;
-    transition: transform 250ms ease;
+  span:last-child {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.15;
   }
 
-  &:hover img {
-    transform: scale(1.015);
+  &:hover {
+    border-color: var(--editorial-accent);
+    color: var(--editorial-accent);
   }
+}
+
+.editorial-feature:nth-child(2) .editorial-feature__visual {
+  background: var(--editorial-surface);
+}
+
+.editorial-feature__code {
+  font-size: 0.67rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
 }
 
 .editorial-eyebrow,
@@ -648,12 +668,18 @@ a {
     grid-template-columns: 1fr;
   }
 
-  .editorial-features {
-    gap: 2.4rem;
+  .editorial-feature {
+    grid-template-columns: 6.5rem minmax(0, 1fr);
+    gap: 1rem;
   }
 
-  .editorial-feature__visual img {
-    aspect-ratio: 4 / 4.6;
+  .editorial-feature__visual {
+    width: 6.5rem;
+    padding: 0.65rem;
+  }
+
+  .editorial-feature h2 {
+    font-size: 0.94rem;
   }
 
   .editorial-sidebar {
