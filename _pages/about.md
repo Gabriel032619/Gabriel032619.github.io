@@ -8,85 +8,64 @@ redirect_from:
   - /about.html
 ---
 
-<section class="profile-hero" aria-labelledby="profile-hero-title">
-  <div class="profile-hero__copy">
-    <p class="profile-kicker">Academic profile</p>
-    <h1 id="profile-hero-title">Computer Science, Cyber Security &amp; Trust</h1>
-    <p class="profile-hero__lead">I am Chenyang Zhao. My academic background spans computer science, cyber security, privacy and trust, with published research in facial emotion analysis.</p>
-    <div class="profile-actions">
-      <a class="profile-button profile-button--primary" href="/publications/">View publications</a>
-      <a class="profile-button profile-button--secondary" href="mailto:cyzhao.research@gmail.com">Get in touch</a>
-    </div>
-    <div class="profile-tags" aria-label="Academic areas">
-      <span>Cyber Security</span>
-      <span>Privacy &amp; Trust</span>
-      <span>Machine Learning</span>
-    </div>
-  </div>
-  <div class="profile-hero__identity" aria-hidden="true">
-    <span class="profile-hero__monogram">CZ</span>
-    <span class="profile-hero__name">Chenyang Zhao</span>
-    <span class="profile-hero__role">Research profile</span>
-  </div>
-</section>
+<header class="academic-intro">
+  <p class="academic-intro__name">Chenyang Zhao</p>
+  <h1>Computer Science and Cyber Security</h1>
+  <p class="academic-intro__summary">My academic background spans computer science, cyber security, privacy and trust, with published research in facial emotion analysis.</p>
+  <nav class="academic-intro__links" aria-label="Profile links">
+    <a href="/publications/">Publications</a>
+    <a href="/cv/">Curriculum Vitae</a>
+    <a href="mailto:cyzhao.research@gmail.com">Email</a>
+    <a href="https://orcid.org/0009-0003-4637-3072">ORCID</a>
+  </nav>
+</header>
 
-<section class="profile-section" aria-labelledby="education-title">
-  <div class="profile-section__heading">
-    <div>
-      <p class="profile-section__kicker">Education</p>
-      <h2 id="education-title">Academic background</h2>
-    </div>
-    <p>Training across computer science and security at two UK universities.</p>
-  </div>
-  <div class="academic-grid">
-    <article class="academic-card">
-      <span class="academic-card__icon" aria-hidden="true"><i class="fas fa-shield-halved"></i></span>
-      <p class="academic-card__level">Postgraduate study</p>
-      <h3>Cyber Security, Privacy and Trust</h3>
-      <p class="academic-card__institution">University of Edinburgh</p>
-      <p class="academic-card__location">Edinburgh, Scotland</p>
+<section class="academic-section" aria-labelledby="education-title">
+  <header class="academic-section__heading">
+    <p>Education</p>
+    <h2 id="education-title">Academic background</h2>
+  </header>
+  <div class="academic-records">
+    <article class="academic-record">
+      <p class="academic-record__type">Postgraduate study</p>
+      <div>
+        <h3>Cyber Security, Privacy and Trust</h3>
+        <p>University of Edinburgh</p>
+        <p class="academic-record__meta">Edinburgh, Scotland, United Kingdom</p>
+      </div>
     </article>
-    <article class="academic-card">
-      <span class="academic-card__icon" aria-hidden="true"><i class="fas fa-code"></i></span>
-      <p class="academic-card__level">Undergraduate study</p>
-      <h3>Computer Science</h3>
-      <p class="academic-card__institution">University of Liverpool</p>
-      <p class="academic-card__location">Liverpool, England</p>
+    <article class="academic-record">
+      <p class="academic-record__type">Undergraduate study</p>
+      <div>
+        <h3>Computer Science</h3>
+        <p>University of Liverpool</p>
+        <p class="academic-record__meta">Liverpool, England, United Kingdom</p>
+      </div>
     </article>
   </div>
 </section>
 
-<section class="profile-section" aria-labelledby="research-title">
-  <div class="profile-section__heading">
-    <div>
-      <p class="profile-section__kicker">Selected research</p>
-      <h2 id="research-title">Facial emotion analysis</h2>
-    </div>
-    <p>A conference paper exploring a multi-layer convolutional neural network approach.</p>
-  </div>
-  <article class="research-feature">
-    <div class="research-feature__meta">
-      <span>Conference paper</span>
-      <span>IEEE ICETCI 2025</span>
-    </div>
+<section class="academic-section" aria-labelledby="research-title">
+  <header class="academic-section__heading">
+    <p>Research</p>
+    <h2 id="research-title">Selected publication</h2>
+  </header>
+  <article class="academic-publication">
+    <p class="academic-publication__meta">Conference paper · IEEE ICETCI · 2025</p>
     <h3>Research on Facial Emotion Analysis Based on Multi-layer Convolutional Neural Network Method</h3>
+    <p>Chenyang Zhao and Chang Liu</p>
     <p>Published in the proceedings of the 2025 IEEE 5th International Conference on Electronic Technology, Communication and Information.</p>
-    <div class="research-feature__footer">
-      <p>Chenyang Zhao · Chang Liu</p>
-      <a href="https://doi.org/10.1109/ICETCI64844.2025.11084056">View DOI</a>
-    </div>
+    <a href="https://doi.org/10.1109/ICETCI64844.2025.11084056">DOI: 10.1109/ICETCI64844.2025.11084056</a>
   </article>
 </section>
 
-<section class="contact-panel" aria-labelledby="contact-title">
+<section class="academic-contact" aria-labelledby="contact-title">
   <div>
-    <p class="profile-section__kicker">Contact</p>
-    <h2 id="contact-title">Connect with me</h2>
-    <p>For academic correspondence, publication enquiries or professional connections.</p>
+    <p class="academic-contact__label">Contact</p>
+    <h2 id="contact-title">Academic correspondence</h2>
   </div>
-  <div class="contact-panel__links">
-    <a href="mailto:cyzhao.research@gmail.com"><i class="fas fa-envelope" aria-hidden="true"></i><span>Email</span></a>
-    <a href="https://orcid.org/0009-0003-4637-3072"><i class="ai ai-orcid" aria-hidden="true"></i><span>ORCID</span></a>
-    <a href="https://github.com/Gabriel032619"><i class="fab fa-github" aria-hidden="true"></i><span>GitHub</span></a>
+  <div class="academic-contact__details">
+    <a href="mailto:cyzhao.research@gmail.com">cyzhao.research@gmail.com</a>
+    <a href="https://github.com/Gabriel032619">github.com/Gabriel032619</a>
   </div>
 </section>
