@@ -10,7 +10,7 @@ redirect_from:
 
 <section id="about-me" class="home-section home-about" aria-labelledby="about-title">
   <h2 id="about-title" class="sr-only">About Me</h2>
-  <p>I am <strong>Chenyang Zhao</strong>. My academic background spans computer science, cyber security, privacy and trust. My current research experience includes machine learning and facial emotion analysis.</p>
+  <p>I am <strong>Chenyang Zhao</strong>. My academic background spans llm safety, computer science, cyber security. My current research experience includes agent deception, llm value alignment and agent safety.</p>
 </section>
 
 <section id="news" class="home-section" aria-labelledby="news-title">
