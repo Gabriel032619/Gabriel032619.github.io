@@ -23,7 +23,8 @@ repository               : "Gabriel032619/Gabriel032619.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           :
+  initials         : "CZ"
   name             : "Chenyang Zhao"
   pronouns         : # example: "she/her"  
   bio              : "Computer Science and Cyber Security"
