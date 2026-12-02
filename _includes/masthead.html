@@ -1,20 +1,19 @@
 {% include base_path %}
 <div class="masthead">
   <div class="masthead__inner-wrap">
-    <a class="site-brand" href="{{ base_path }}/" aria-label="{{ site.title }} home">
-      <span class="site-brand__name">{{ site.title }}</span>
-      <span class="site-brand__subtitle">Academic Portfolio</span>
-    </a>
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav">
         <ul class="visible-links">
+          <li class="masthead__menu-item masthead__menu-item--lg persist {% if page.url == '/' %}selected{% endif %}">
+            <a href="{{ base_path }}/">Homepage</a>
+          </li>
           {% for link in site.data.navigation.main %}
             {% if link.url contains 'http' %}
               {% assign domain = '' %}
             {% else %}
               {% assign domain = base_path %}
             {% endif %}
-            <li class="masthead__menu-item persist {% if link.url == '/' and page.url == '/' %}selected{% elsif link.url != '/' and link.url != '/#contact' and page.url contains link.url %}selected{% endif %}">
+            <li class="masthead__menu-item {% if link.url == '/cv/' and page.url contains link.url %}selected{% endif %}">
               <a href="{{ domain }}{{ link.url }}">{{ link.title }}</a>
             </li>
           {% endfor %}
