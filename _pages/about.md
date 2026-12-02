@@ -2,70 +2,93 @@
 permalink: /
 title: "Chenyang Zhao"
 hide_title: true
-author_profile: true
+author_profile: false
 redirect_from:
   - /about/
   - /about.html
 ---
 
-<header class="academic-intro">
-  <p class="academic-intro__name">Chenyang Zhao</p>
-  <h1>Computer Science and Cyber Security</h1>
-  <p class="academic-intro__summary">My academic background spans computer science, cyber security, privacy and trust, with published research in facial emotion analysis.</p>
-  <nav class="academic-intro__links" aria-label="Profile links">
-    <a href="/publications/">Publications</a>
-    <a href="/cv/">Curriculum Vitae</a>
-    <a href="mailto:cyzhao.research@gmail.com">Email</a>
-    <a href="https://orcid.org/0009-0003-4637-3072">ORCID</a>
-  </nav>
-</header>
+<div class="editorial-home">
+  <div class="editorial-grid">
+    <main class="editorial-main" aria-labelledby="selected-work-title">
+      <h2 id="selected-work-title" class="editorial-heading">Selected academic work</h2>
 
-<section class="academic-section" aria-labelledby="education-title">
-  <header class="academic-section__heading">
-    <p>Education</p>
-    <h2 id="education-title">Academic background</h2>
-  </header>
-  <div class="academic-records">
-    <article class="academic-record">
-      <p class="academic-record__type">Postgraduate study</p>
-      <div>
-        <h3>Cyber Security, Privacy and Trust</h3>
-        <p>University of Edinburgh</p>
-        <p class="academic-record__meta">Edinburgh, Scotland, United Kingdom</p>
+      <div class="editorial-features">
+        <article class="editorial-feature">
+          <a class="editorial-feature__visual" href="https://doi.org/10.1109/ICETCI64844.2025.11084056">
+            <img src="/images/publication-cnn.svg" alt="Editorial cover for the facial emotion analysis publication">
+          </a>
+          <p class="editorial-eyebrow">Publication · IEEE ICETCI · 2025</p>
+          <h2><a href="https://doi.org/10.1109/ICETCI64844.2025.11084056">Research on Facial Emotion Analysis Based on Multi-layer Convolutional Neural Network Method</a></h2>
+          <p>Chenyang Zhao and Chang Liu</p>
+        </article>
+
+        <article class="editorial-feature">
+          <a class="editorial-feature__visual" href="/cv/#cv-education">
+            <img src="/images/research-security.svg" alt="Editorial cover representing cyber security, privacy and trust">
+          </a>
+          <p class="editorial-eyebrow">Research profile</p>
+          <h2><a href="/cv/#cv-education">Cyber Security, Privacy and Trust</a></h2>
+          <p>Postgraduate study at the University of Edinburgh, grounded in a computer science background.</p>
+        </article>
       </div>
-    </article>
-    <article class="academic-record">
-      <p class="academic-record__type">Undergraduate study</p>
-      <div>
-        <h3>Computer Science</h3>
-        <p>University of Liverpool</p>
-        <p class="academic-record__meta">Liverpool, England, United Kingdom</p>
-      </div>
-    </article>
-  </div>
-</section>
+    </main>
 
-<section class="academic-section" aria-labelledby="research-title">
-  <header class="academic-section__heading">
-    <p>Research</p>
-    <h2 id="research-title">Selected publication</h2>
-  </header>
-  <article class="academic-publication">
-    <p class="academic-publication__meta">Conference paper · IEEE ICETCI · 2025</p>
-    <h3>Research on Facial Emotion Analysis Based on Multi-layer Convolutional Neural Network Method</h3>
-    <p>Chenyang Zhao and Chang Liu</p>
-    <p>Published in the proceedings of the 2025 IEEE 5th International Conference on Electronic Technology, Communication and Information.</p>
-    <a href="https://doi.org/10.1109/ICETCI64844.2025.11084056">DOI: 10.1109/ICETCI64844.2025.11084056</a>
-  </article>
-</section>
+    <aside class="editorial-sidebar" aria-label="Academic profile">
+      <section class="profile-welcome">
+        <h2 class="editorial-heading">Welcome</h2>
+        <div class="profile-welcome__intro">
+          <div class="profile-monogram" aria-hidden="true">CZ</div>
+          <p>I am Chenyang Zhao. My academic background spans computer science, cyber security, privacy and trust, with published research in facial emotion analysis.</p>
+        </div>
+        <nav class="profile-links" aria-label="Academic links">
+          <a href="mailto:cyzhao.research@gmail.com" aria-label="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a>
+          <a href="https://orcid.org/0009-0003-4637-3072" aria-label="ORCID"><i class="ai ai-orcid" aria-hidden="true"></i></a>
+          <a href="https://github.com/Gabriel032619" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+        </nav>
+      </section>
 
-<section class="academic-contact" aria-labelledby="contact-title">
-  <div>
-    <p class="academic-contact__label">Contact</p>
-    <h2 id="contact-title">Academic correspondence</h2>
+      <section class="profile-panel" aria-labelledby="interests-title">
+        <h2 id="interests-title" class="editorial-heading">Research interests</h2>
+        <ul>
+          <li>Cyber security</li>
+          <li>Privacy and trust</li>
+          <li>Machine learning</li>
+          <li>Facial emotion analysis</li>
+        </ul>
+      </section>
+    </aside>
   </div>
-  <div class="academic-contact__details">
-    <a href="mailto:cyzhao.research@gmail.com">cyzhao.research@gmail.com</a>
-    <a href="https://github.com/Gabriel032619">github.com/Gabriel032619</a>
-  </div>
-</section>
+
+  <section class="academic-overview" aria-labelledby="overview-title">
+    <h2 id="overview-title" class="editorial-heading">Academic profile</h2>
+    <div class="academic-overview__grid">
+      <article>
+        <p class="editorial-eyebrow">Postgraduate</p>
+        <h3>University of Edinburgh</h3>
+        <p>Cyber Security, Privacy and Trust</p>
+      </article>
+      <article>
+        <p class="editorial-eyebrow">Undergraduate</p>
+        <h3>University of Liverpool</h3>
+        <p>Computer Science</p>
+      </article>
+      <article>
+        <p class="editorial-eyebrow">Research output</p>
+        <h3>IEEE ICETCI 2025</h3>
+        <p>Facial emotion analysis using a multi-layer convolutional neural network.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="contact" class="editorial-contact" aria-labelledby="contact-title">
+    <div>
+      <p class="editorial-eyebrow">Contact</p>
+      <h2 id="contact-title">Academic correspondence</h2>
+    </div>
+    <div class="editorial-contact__links">
+      <a href="mailto:cyzhao.research@gmail.com">cyzhao.research@gmail.com</a>
+      <a href="https://orcid.org/0009-0003-4637-3072">ORCID 0009-0003-4637-3072</a>
+    </div>
+  </section>
+</div>
